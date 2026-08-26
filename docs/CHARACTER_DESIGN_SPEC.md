@@ -4,15 +4,14 @@
 
 | 主题 | 形象 | 源设定图 | 运行图 |
 |---|---|---|---|
-| GPT | 白发紫瞳龙娘 | `src/assets/characters/gpt/reference/character-sheet.png` | `src/assets/characters/gpt/idle.png` |
+| GPT | 白发紫瞳龙娘 | `src/assets/characters/gpt/reference/character-sheet.jpg` | `src/assets/characters/gpt/idle.png` |
 | Claude | 珊瑚橙水母娘 | `src/assets/characters/claude/reference/character-sheet.png` | `src/assets/characters/claude/idle.png` |
 | Gemini | 深蓝紫猫娘 | `src/assets/characters/gemini/reference/character-sheet.png` | `src/assets/characters/gemini/idle.png` |
 | DeepSeek | 蓝白鲸娘 | `src/assets/characters/deepseek/reference/character-sheet.png` | `src/assets/characters/deepseek/idle.png` |
 | Grok | 黑羽乌鸦娘 | `src/assets/characters/grok/reference/character-sheet.png` | `src/assets/characters/grok/idle.png` |
 
-这五张设定图是当前本地原型的最终视觉来源。不得调用生成模型重绘、
-补全、换装或修正图中的 Logo/品牌细节。四张新图按用户确认原样使用；
-DeepSeek 新鲸娘取代旧项目中的小鲸鱼图。
+这五张设定图是当前公开仓库的固定视觉来源。不得调用生成模型重绘、
+补全、换装或修正图中的 Logo/品牌细节，也不得把其他项目的旧角色素材带回本仓库。
 
 ## 2. 提取与透明化
 
@@ -78,10 +77,10 @@ usage: public-distribution
 release_eligible: true
 ```
 
-该状态只记录 Cloudborne 对当前五个自有生成文件的公开展示和 DMG/EXE
-分发许可，不代表与相关模型品牌存在官方合作、授权或背书关系。旧
-DeepSeek 小鲸鱼仓库的 MIT 许可不覆盖当前 DeepSeek 鲸娘，也不覆盖其余
-四张图。
+该状态只表示 Cloudborne 对当前五个自有生成文件拥有在本项目公开展示、并在
+另行确认后用于 Cloudborne 官方发行包的权利；本公开仓库当前不配置或发布
+DMG/EXE。它不代表与相关模型品牌存在官方合作、授权或背书关系，也不授予
+第三方复制、再分发或制作衍生项目的权利。
 
 Cloudborne 不得宣称与 OpenAI、Anthropic、Google、xAI 或 DeepSeek 存在官方
 合作、授权或背书关系。

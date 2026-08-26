@@ -58,6 +58,12 @@ npm run assets:verify
 
 `assets:process` 会从角色设定图重新生成运行时透明 PNG，可能覆盖当前运行时素材；只在确认需要重新处理素材时使用。
 
+## 交给智能体协作
+
+```text
+请先阅读 README.md、docs/ARCHITECTURE.md 和 docs/CONTRIBUTING.md，确认只在本仓库开发 Cloudborne Companion 桌宠客户端。先做只读审计或 dry-run，列出准确写入路径和备份路径；不要读取或写入服务器、生产 API、凭据或私有适配器。完成修改后运行项目检查并报告实际结果；涉及权限、发布或敏感文件时先停下等待确认。
+```
+
 ## 协作方式
 
 - `main` 只接受 Pull Request。

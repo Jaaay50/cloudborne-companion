@@ -40,5 +40,8 @@ separate images or alter the supplied character artwork.
 ## Brand and release boundary
 
 The themes are clearly labeled model references, not official model clients or
-endorsements. The release status permits Cloudborne's own public website and
-DMG/EXE distribution only; it does not grant or imply third-party brand rights.
+endorsements. The asset status only records Cloudborne's own right to display
+these files publicly and, after separate confirmation, use them in an official
+Cloudborne package. This repository currently has no release or DMG/EXE
+publishing workflow and grants no third-party copying, redistribution, or brand
+rights.
