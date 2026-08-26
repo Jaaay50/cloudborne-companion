@@ -6,7 +6,6 @@ from __future__ import annotations
 import sys
 from pathlib import Path
 
-import numpy as np
 from PIL import Image
 
 
@@ -24,19 +23,25 @@ def verify(character: str) -> list[str]:
         errors.append(f"{character}: expected 1024x1024, got {image.size}")
     if image.mode != "RGBA":
         errors.append(f"{character}: expected RGBA, got {image.mode}")
-    rgba = np.array(image.convert("RGBA"))
-    alpha = rgba[:, :, 3]
-    ys, xs = np.where(alpha > 8)
-    if not len(xs):
+    alpha = image.getchannel("A")
+    bbox = alpha.point(lambda value: 255 if value > 8 else 0).getbbox()
+    if bbox is None:
         return errors + [f"{character}: no visible pixels"]
-    bbox = (int(xs.min()), int(ys.min()), int(xs.max()), int(ys.max()))
-    if bbox[1] < 30 or bbox[3] > 1000:
+    left, top, right, bottom = bbox
+    if top < 30 or bottom > 1000:
         errors.append(f"{character}: unsafe vertical crop bbox={bbox}")
-    if bbox[0] < 8 or bbox[2] > 1016:
+    if left < 8 or right > 1016:
         errors.append(f"{character}: unsafe horizontal crop bbox={bbox}")
-    if alpha[0].max() > 8 or alpha[-1].max() > 8 or alpha[:, 0].max() > 8 or alpha[:, -1].max() > 8:
+    edge_pixels = [
+        *alpha.crop((0, 0, image.width, 1)).getdata(),
+        *alpha.crop((0, image.height - 1, image.width, image.height)).getdata(),
+        *alpha.crop((0, 0, 1, image.height)).getdata(),
+        *alpha.crop((image.width - 1, 0, image.width, image.height)).getdata(),
+    ]
+    if max(edge_pixels, default=0) > 8:
         errors.append(f"{character}: foreground touches canvas edge bbox={bbox}")
-    print(f"{character}: size={image.size} mode={image.mode} bbox={bbox} alpha={int(alpha.min())}:{int(alpha.max())}")
+    extrema = alpha.getextrema()
+    print(f"{character}: size={image.size} mode={image.mode} bbox={bbox} alpha={extrema[0]}:{extrema[1]}")
     return errors
 
 
