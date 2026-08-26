@@ -1,0 +1,6 @@
+# Keep the public boundary and security-sensitive desktop wiring under owner review.
+* @Jaaay50
+src-tauri/** @Jaaay50
+.github/** @Jaaay50
+ASSET_LICENSES.md @Jaaay50
+LICENSE-NOTICE.md @Jaaay50

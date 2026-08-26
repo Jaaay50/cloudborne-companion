@@ -1,0 +1,25 @@
+{
+  "name": "cloudborne-companion",
+  "version": "0.1.0",
+  "description": "Cloudborne desktop balance companion for macOS and Windows",
+  "license": "SEE LICENSE-NOTICE.md",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "assets:process": "python3 scripts/process-character-assets.py",
+    "assets:verify": "python3 scripts/verify-character-assets.py",
+    "preview": "vite preview",
+    "tauri": "tauri",
+    "security:scan": "node scripts/security-scan.mjs",
+    "tauri:build": "npm run build && tauri build"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "^2"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2",
+    "typescript": "~5.6.2",
+    "vite": "^6.0.3"
+  }
+}
