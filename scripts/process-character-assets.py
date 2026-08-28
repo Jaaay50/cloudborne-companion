@@ -18,7 +18,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parents[1]
 CHARACTERS = {
     "gpt": ((0, 0, 620, 1024), "reference/character-sheet.png"),
-    "claude": ((0, 0, 540, 1024), "reference/character-sheet.png"),
+    "claude": ((0, 0, 575, 1024), "reference/character-sheet.png"),
     "gemini": ((0, 0, 580, 1024), "reference/character-sheet.png"),
     "deepseek": ((0, 0, 580, 1024), "reference/character-sheet.png"),
     "grok": ((0, 0, 600, 1024), "reference/character-sheet.png"),

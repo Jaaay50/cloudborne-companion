@@ -14,4 +14,6 @@ Copyright © 2026 Jaaay50 / Pier. All rights reserved.
 | DeepSeek | `src/assets/characters/deepseek/reference/character-sheet.png` | `src/assets/characters/deepseek/idle.png` |
 | Grok | `src/assets/characters/grok/reference/character-sheet.png` | `src/assets/characters/grok/idle.png` |
 
+Claude 主题源图已于 2026-08-28 替换为项目所有者确认授权的角色设定图。运行时文件 `src/assets/characters/claude/idle.png` 由该源图通过仓库内的离线素材处理脚本生成，作者、权利归属与使用范围继续遵循本说明。
+
 相关模型名称仅用于区分视觉主题。Cloudborne 与 OpenAI、Anthropic、Google、xAI 或 DeepSeek 不存在隶属、授权或背书关系，本文也不主张取得上述主体的商标权。
